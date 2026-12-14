@@ -1,0 +1,4 @@
+﻿method,analysis,successful_bootstrap_replicates,requested_bootstrap_replicates
+RF,Overall,200,200
+RF,ICE,200,200
+RF,Coverage,200,200
