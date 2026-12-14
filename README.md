@@ -1,9 +1,14 @@
-# DML_for_permafrost_lakes
-Code and data for article "Diverse thresholds in permafrost-lake transitions from expansion to shrinkage"
+# Spatial DML with ADRF Spline Optimization
 
-Two raw data files, `Data_all_Part1.csv` and `Data_all_Part2.csv`, are provided for causal machine‑learning research. These two split files need to be concatenated into one complete dataset prior to running any computation.
+This repository contains code and results for spatial double machine learning (DML) analysis, including generalized additive model (GAM) analysis, common support screening, and DML estimation with spline-based average dose-response function (ADRF) optimization.
 
-`ITE_ALL.csv` presents the individual treatment effect (ITE) results of warmer condition on lake states.
+## Repository Structure
 
-For additional code and datasets, please refer to https://codeocean.com/capsule/5043256/tree, where the online‑executable analysis report is provided.
-
+```text
+.
+├── DML-stage.ipynb                         # Main program: GAM analysis, common support screening, and DML analysis
+├── Figs.ipynb                              # Code for generating figures
+├── data/                                   # Input data (split into two parts)
+├── GAM_results/                            # GAM analysis results and reports
+├── Overlap_diagnostics/                    # Common support analysis results and reports
+└── Spatial_DML_ADRF_Spline_Optimized/      # DML results and reports
